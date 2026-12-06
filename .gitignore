@@ -10,17 +10,3 @@ android/build/
 android/capacitor-cordova-android-plugins/build/
 *.apk
 *.aab
-# Publish hygiene & bloat exclusions
-.env
-.env.*
-!.env.example
-.npm-cache/
-.build/
-DerivedData/
-.gradle/
-android/local.properties
-ios/App/Pods/
-__pycache__/
-.venv/
-coverage/
-*.ipa
